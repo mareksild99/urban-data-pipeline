@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and environment variables
+.env
+
+# Raw data
+data/raw/*
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
