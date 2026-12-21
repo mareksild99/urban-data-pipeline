@@ -9,7 +9,7 @@ __pycache__/
 .env
 
 # Raw data
-data/raw/*
+data/
 
 # IDE settings
 .vscode/
